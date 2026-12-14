@@ -175,7 +175,7 @@ pip install -r requirements.txt
 ```bash
 streamlit run ./src/dashboardv3.py
 ```
-*(Or access the deployed version directly at [canadian-tech-housing-affordability.streamlit.app](https://canadian-tech-housing-affordability-nisarg.streamlit.app/))*
+*(Or access the deployed version directly at [canadian-tech-housing-affordability-nisarg.streamlit.app](https://canadian-tech-housing-affordability-nisarg.streamlit.app/))*
 
 ---
 
