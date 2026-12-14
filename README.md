@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="MIT License"/>
 </p>
 
-> **Interactive Dashboard:** Explore the data, affordability indicators, and statistical comparisons live at **[canadian-tech-housing-affordability.streamlit.app](https://canadian-tech-housing-affordability.streamlit.app/)**
+> **Interactive Dashboard:** Explore the data, affordability indicators, and statistical comparisons live at **[canadian-tech-housing-affordability-nisarg.streamlit.app](https://canadian-tech-housing-affordability-nisarg.streamlit.app/)**
 
 ---
 
