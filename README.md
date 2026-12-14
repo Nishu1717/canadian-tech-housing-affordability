@@ -3,7 +3,7 @@
 ### Evaluating Employment Opportunities, Advertised Salaries, and Rental Housing Affordability Across Toronto, Vancouver, and Montréal
 
 <p align="left">
-  <a href="https://canadian-tech-housing-affordability.streamlit.app/">
+  <a href="https://canadian-tech-housing-affordability-nisarg.streamlit.app/">
     <img src="https://img.shields.io/badge/Live_Dashboard-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Streamlit Dashboard"/>
   </a>
   <img src="https://img.shields.io/badge/Course-DAMO--699--1_Fall_2026-0052CC?style=for-the-badge" alt="Course"/>
@@ -175,7 +175,7 @@ pip install -r requirements.txt
 ```bash
 streamlit run ./src/dashboardv3.py
 ```
-*(Or access the deployed version directly at [canadian-tech-housing-affordability.streamlit.app](https://canadian-tech-housing-affordability.streamlit.app/))*
+*(Or access the deployed version directly at [canadian-tech-housing-affordability.streamlit.app](https://canadian-tech-housing-affordability-nisarg.streamlit.app/))*
 
 ---
 
